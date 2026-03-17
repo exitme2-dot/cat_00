@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Patrick+Hand&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-hand-heading: "Kalam", cursive;
+  --font-hand-body: "Patrick Hand", cursive;
+  
+  --color-paper-bg: #fdfbf7;
+  --color-pencil-black: #2d2d2d;
+  --color-paper-muted: #e5e0d8;
+  --color-marker-red: #ff4d4d;
+  --color-pen-blue: #2d5da1;
+  --color-postit-yellow: #fff9c4;
+}
+
+@layer base {
+  body {
+    @apply bg-paper-bg text-pencil-black font-hand-body text-xl;
+    background-image: radial-gradient(#e5e0d8 1px, transparent 1px);
+    background-size: 24px 24px;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%232d2d2d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19l7-7 3 3-7 7-3-3z'%3E%3C/path%3E%3Cpath d='M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z'%3E%3C/path%3E%3Cpath d='M2 2l1.5 1.5'%3E%3C/path%3E%3Cpath d='M13 18l1.5 1.5'%3E%3C/path%3E%3C/svg%3E"), auto;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-hand-heading;
+  }
+}
+
+@layer utilities {
+  .shadow-hard {
+    box-shadow: 4px 4px 0px 0px #2d2d2d;
+  }
+  .shadow-hard-lg {
+    box-shadow: 8px 8px 0px 0px #2d2d2d;
+  }
+  .shadow-hard-sm {
+    box-shadow: 2px 2px 0px 0px #2d2d2d;
+  }
+}
